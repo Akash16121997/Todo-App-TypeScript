@@ -1,6 +1,9 @@
 {
   "compilerOptions": {
     "target": "es5",
+     "compilerOptions": {
+    "jsx": "react-jsx"
+  },
     "lib": [
       "dom",
       "dom.iterable",
